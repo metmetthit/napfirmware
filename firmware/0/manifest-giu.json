@@ -1,6 +1,6 @@
 {
  "name": "Print server (mọi máy in)",
- "version": "v42-vitinhanphu-20261130",
+ "version": "v44-vitinhanphu-20261130",
  "new_install_prompt_erase": false,
  "builds": [
   {
