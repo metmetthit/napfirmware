@@ -5,8 +5,8 @@
 <meta name="theme-color" content="#080f1d">
 <title>Nạp firmware · Vi Tính An Phú</title>
 <meta name="description" content="Nạp firmware máy in Wi-Fi Vi Tính An Phú vào ESP32-S3 ngay trên trình duyệt.">
-  <script type="module" crossorigin src="./assets/index-C4SW8azZ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bt61mngs.css">
+  <script type="module" crossorigin src="./assets/index-2GwdfbgF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C4DPZRms.css">
 </head>
 <body>
 <div class="shell">
@@ -50,6 +50,15 @@
           <div slot="unsupported" class="note warn">Trình duyệt này chưa nạp được. Hãy mở trang bằng <b>Chrome</b> hoặc <b>Edge</b> trên máy tính.</div>
           <div slot="not-allowed" class="note warn">Cần mở trang bằng địa chỉ <b>https://</b> để kết nối cổng USB.</div>
         </esp-web-install-button>
+        <div class="device" id="device" hidden>
+          <b>✓ Thiết bị đã vào mạng Wi-Fi</b>
+          <a class="addr" id="devUrl" target="_blank"></a>
+          <div class="row">
+            <a class="btn sm go" id="devOpen" target="_blank">Mở trang thiết bị ↗</a>
+            <button class="btn sm" id="devCopy" type="button">Sao chép địa chỉ</button>
+          </div>
+          <small>Hoặc mở <a href="http://vitinhanphu.local/" target="_blank">vitinhanphu.local</a> trên máy tính cùng mạng.</small>
+        </div>
         <p class="small muted" style="margin:10px 0 0">Trình duyệt sẽ hỏi chọn cổng USB. Chỉ dùng được trên <b>Chrome</b> hoặc <b>Edge</b> trên máy tính.</p>
       </div>
     </section>
