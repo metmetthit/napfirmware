@@ -1,8 +1,8 @@
 {
  "profile": "all",
- "version": "v48-vitinhanphu-20261204",
+ "version": "v55-vitinhanphu-20261205",
  "file": "firmware.bin",
- "sha256": "2d8df9cd85bb22977de60302c697da6145c04cf5c4e61156ef111e40e00d6c6c",
- "size": 2056848,
+ "sha256": "6a6d4bc1465112be9e77d6fe96c44d1d4c83c943ed093c800158a4e50c02119f",
+ "size": 2082336,
  "notes": ""
 }
